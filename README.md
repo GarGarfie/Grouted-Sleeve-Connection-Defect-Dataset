@@ -1,8 +1,7 @@
 # Grouted Sleeve Connection Defect Mechanical Performance Dataset
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-<!-- After enabling Zenodo GitHub integration and publishing Release v1.0.0, replace the badge below with your Zenodo DOI badge -->
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850210.svg)](https://doi.org/10.5281/zenodo.24850210)
 
 A structured, machine-readable experimental dataset of defective **grouted sleeve (GS)** reinforcing-bar connections compiled from **41 peer-reviewed experimental studies (2018–2026)**. All defect classifications, residual anchorage ratios, and strength/displacement retention metrics have been harmonized onto unified physical definitions to enable cross-study benchmarking, failure-mode boundary calibration, and data-driven performance modeling.
 
@@ -95,15 +94,25 @@ python scripts/verify_dataset.py
 
 ## Citation
 
-If you use this dataset in your research, machine-learning models, or engineering assessments, please cite both the dataset (via [`CITATION.cff`](CITATION.cff) / Zenodo DOI once archived) and the original source studies listed in `data/11_source_study_references.csv`:
+If you use this dataset in your research, machine-learning models, or engineering assessments, please cite both the Zenodo dataset archive (version v1.0.0 DOI: [`10.5281/zenodo.24850210`](https://doi.org/10.5281/zenodo.24850210); all-versions Concept DOI: [`10.5281/zenodo.24850209`](https://doi.org/10.5281/zenodo.24850209)) and the associated manuscript, as well as the original experimental source studies listed in `data/11_source_study_references.csv`:
 
 ```bibtex
+@dataset{Xiao2026_GS_Defect_Dataset,
+  author    = {Xiao, Shuoting and Fomin, Nikita Igorevich and Xin, Haihui and Kolmakova, Yulia Dmitrievna and Liu, Chong and Zhang, Pengcheng},
+  title     = {Grouted Sleeve Connection Defect Mechanical Performance Dataset},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.24850210},
+  url       = {https://doi.org/10.5281/zenodo.24850210}
+}
+
 @article{Xiao2026_GS_Defects,
   author  = {Xiao, Shuoting and Fomin, Nikita Igorevich and Xin, Haihui and Kolmakova, Yulia Dmitrievna and Liu, Chong and Zhang, Pengcheng},
   title   = {Causes, Performance Degradation, and Failure-Mode Transition of Grouted Sleeve Connections with Multiple Defect Types},
   journal = {Materials},
   year    = {2026},
-  note    = {Dataset repository: https://github.com/GarGarfie/Grouted-Sleeve-Connection-Defect-Dataset}
+  note    = {Dataset DOI: 10.5281/zenodo.24850210}
 }
 ```
 

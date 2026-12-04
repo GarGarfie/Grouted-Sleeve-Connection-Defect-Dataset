@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "title": "Grouted Sleeve Connection Defect Mechanical Performance Dataset",
+  "keywords": [
+    "grouted sleeve connection",
+    "precast concrete",
+    "grouting defects",
+    "bond-slip behavior",
+    "failure mode transition",
+    "combined defects",
+    "structural engineering dataset"
+  ],
+  "creators": [
+    {
+      "name": "Xiao, Shuoting",
+      "affiliation": "Institute of Civil Engineering and Architecture, Ural Federal University, Yekaterinburg, Russia"
+    },
+    {
+      "name": "Fomin, Nikita Igorevich",
+      "affiliation": "Institute of Civil Engineering and Architecture, Ural Federal University, Yekaterinburg, Russia"
+    },
+    {
+      "name": "Xin, Haihui",
+      "affiliation": "Faculty of Safety Engineering, China University of Mining and Technology, Xuzhou, China"
+    },
+    {
+      "name": "Kolmakova, Yulia Dmitrievna",
+      "affiliation": "Institute of Civil Engineering and Architecture, Ural Federal University, Yekaterinburg, Russia"
+    },
+    {
+      "name": "Liu, Chong",
+      "affiliation": "Institute of Civil Engineering and Architecture, Ural Federal University, Yekaterinburg, Russia"
+    },
+    {
+      "name": "Zhang, Pengcheng",
+      "affiliation": "Faculty of Safety Engineering, China University of Mining and Technology, Xuzhou, China"
+    }
+  ]
+}

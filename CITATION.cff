@@ -4,6 +4,14 @@ type: dataset
 title: "Grouted Sleeve Connection Defect Mechanical Performance Dataset"
 version: "1.0.0"
 date-released: "2026-12-05"
+doi: "10.5281/zenodo.24850210"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24850210"
+    description: "Zenodo archive for version v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.24850209"
+    description: "Zenodo Concept DOI representing all versions"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/GarGarfie/Grouted-Sleeve-Connection-Defect-Dataset"
 abstract: >-
