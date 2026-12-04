@@ -1,0 +1,33 @@
+record_id,study_id,combination_type,combined_specimen_id,single_factor_A,R_fust_A,mode_A,single_factor_B,R_fust_B,mode_B,R_fust_linear_sum,R_fust_combined_observed,mode_combined,observed_minus_linear_pct,interaction_classification,both_singles_T_combined_P,control_specimen_id,note
+1,Yang2025,High w/b ratio + grouting void,ED(2d)-0.16-I,W/B 0.16,0.9657,T,ED 2d,0.925,P,0.8907,0.9248,P,3.4,Less than linear sum (difference > +3%),False,FG-0.12-I,Repeated-tension group (-I)
+2,Yang2025,High w/b ratio + grouting void,ED(4d)-0.16-I,W/B 0.16,0.9657,T,ED 4d,0.5811,P,0.5468,0.4417,P,-10.5,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+3,Yang2025,High w/b ratio + grouting void,MD(2d)-0.16-I,W/B 0.16,0.9657,T,MD 2d,0.8576,P,0.8232,0.8571,P,3.4,Less than linear sum (difference > +3%),False,FG-0.12-I,Repeated-tension group (-I)
+4,Yang2025,High w/b ratio + grouting void,MD(4d)-0.16-I,W/B 0.16,0.9657,T,MD 4d,0.6705,P,0.6361,0.4583,P,-17.8,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+5,Yang2025,High w/b ratio + grouting void,UD(2d)-0.16-I,W/B 0.16,0.9657,T,UD 2d,0.8535,P,0.8191,0.7737,P,-4.5,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+6,Yang2025,High w/b ratio + grouting void,UD(4d)-0.16-I,W/B 0.16,0.9657,T,UD 4d,0.6619,P,0.6276,0.5615,P,-6.6,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+7,Yang2025,High w/b ratio + grouting void,ED(2d)-0.20-I,W/B 0.20,0.9455,P,ED 2d,0.925,P,0.8705,0.5763,P,-29.4,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+8,Yang2025,High w/b ratio + grouting void,ED(4d)-0.20-I,W/B 0.20,0.9455,P,ED 4d,0.5811,P,0.5266,0.2813,P,-24.5,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+9,Yang2025,High w/b ratio + grouting void,MD(2d)-0.20-I,W/B 0.20,0.9455,P,MD 2d,0.8576,P,0.8031,0.8092,P,0.6,Approximately linear (within +-3%),False,FG-0.12-I,Repeated-tension group (-I)
+10,Yang2025,High w/b ratio + grouting void,MD(4d)-0.20-I,W/B 0.20,0.9455,P,MD 4d,0.6705,P,0.616,0.3875,P,-22.8,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+11,Yang2025,High w/b ratio + grouting void,UD(2d)-0.20-I,W/B 0.20,0.9455,P,UD 2d,0.8535,P,0.7989,0.3554,P,-44.4,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+12,Yang2025,High w/b ratio + grouting void,UD(4d)-0.20-I,W/B 0.20,0.9455,P,UD 4d,0.6619,P,0.6074,0.4437,P,-16.4,Greater than linear sum (extra loss > 3%),False,FG-0.12-I,Repeated-tension group (-I)
+13,WangT2022,Insufficient anchorage + low grout strength,G14B4C70,l_e 4d,0.7534,P,C70,0.9904,T,0.7437,0.6425,P,-10.1,Greater than linear sum (extra loss > 3%),False,G14B8C85,
+14,WangT2022,Insufficient anchorage + low grout strength,G14B4C50,l_e 4d,0.7534,P,C50,0.9406,P,0.6939,0.5442,P,-15,Greater than linear sum (extra loss > 3%),False,G14B8C85,
+15,WangT2022,Insufficient anchorage + low grout strength,G14B5C70,l_e 5d,0.914,P,C70,0.9904,T,0.9044,0.7794,P,-12.5,Greater than linear sum (extra loss > 3%),False,G14B8C85,
+16,WangT2022,Insufficient anchorage + low grout strength,G14B5C50,l_e 5d,0.914,P,C50,0.9406,P,0.8546,0.7392,P,-11.5,Greater than linear sum (extra loss > 3%),False,G14B8C85,
+17,WangT2022,Insufficient anchorage + low grout strength,G14B6C70,l_e 6d,0.9873,T,C70,0.9904,T,0.9777,0.919,P,-5.9,Greater than linear sum (extra loss > 3%),True,G14B8C85,
+18,WangT2022,Insufficient anchorage + low grout strength,G14B6C50,l_e 6d,0.9873,T,C50,0.9406,P,0.9279,0.812,P,-11.6,Greater than linear sum (extra loss > 3%),False,G14B8C85,
+19,Ma2025,Parallel eccentricity + top void,GT-E50-B80-1,η_e 50%,1.007,TTT,Grouting fullness 80% (20% top void),1.0049,TTT,1.0119,0.9843,P,-2.8,Approximately linear (within +-3%),True,GT-E0-B100 mean,
+20,Ma2025,Parallel eccentricity + top void,GT-E50-B80-2,η_e 50%,1.007,TTT,Grouting fullness 80% (20% top void),1.0049,TTT,1.0119,0.9729,P,-3.9,Greater than linear sum (extra loss > 3%),True,GT-E0-B100 mean,
+21,Ma2025,Parallel eccentricity + top void,GT-E50-B80-3,η_e 50%,1.007,TTT,Grouting fullness 80% (20% top void),1.0049,TTT,1.0119,0.9648,P,-4.7,Greater than linear sum (extra loss > 3%),True,GT-E0-B100 mean,
+22,Ma2025,Parallel eccentricity + top void,GT-E50-B60-1,η_e 50%,1.007,TTT,Grouting fullness 60% (40% top void),0.77,PPP,0.777,0.7242,P,-5.3,Greater than linear sum (extra loss > 3%),False,GT-E0-B100 mean,
+23,Ma2025,Parallel eccentricity + top void,GT-E50-B60-2,η_e 50%,1.007,TTT,Grouting fullness 60% (40% top void),0.77,PPP,0.777,0.7453,P,-3.2,Greater than linear sum (extra loss > 3%),False,GT-E0-B100 mean,
+24,Ma2025,Parallel eccentricity + top void,GT-E50-B60-3,η_e 50%,1.007,TTT,Grouting fullness 60% (40% top void),0.77,PPP,0.777,0.7388,P,-3.8,Greater than linear sum (extra loss > 3%),False,GT-E0-B100 mean,
+25,Ma2025,Parallel eccentricity + top void,GT-E100-B80-1,η_e 100%,1.0041,TTT,Grouting fullness 80% (20% top void),1.0049,TTT,1.0089,0.9656,P,-4.3,Greater than linear sum (extra loss > 3%),True,GT-E0-B100 mean,
+26,Ma2025,Parallel eccentricity + top void,GT-E100-B80-2,η_e 100%,1.0041,TTT,Grouting fullness 80% (20% top void),1.0049,TTT,1.0089,0.955,P,-5.4,Greater than linear sum (extra loss > 3%),True,GT-E0-B100 mean,
+27,Ma2025,Parallel eccentricity + top void,GT-E100-B80-3,η_e 100%,1.0041,TTT,Grouting fullness 80% (20% top void),1.0049,TTT,1.0089,0.9453,P,-6.4,Greater than linear sum (extra loss > 3%),True,GT-E0-B100 mean,
+28,Ma2025,Parallel eccentricity + top void,GT-E100-B60-1,η_e 100%,1.0041,TTT,Grouting fullness 60% (40% top void),0.77,PPP,0.774,0.6974,P,-7.7,Greater than linear sum (extra loss > 3%),False,GT-E0-B100 mean,
+29,Ma2025,Parallel eccentricity + top void,GT-E100-B60-2,η_e 100%,1.0041,TTT,Grouting fullness 60% (40% top void),0.77,PPP,0.774,0.6697,P,-10.4,Greater than linear sum (extra loss > 3%),False,GT-E0-B100 mean,
+30,Ma2025,Parallel eccentricity + top void,GT-E100-B60-3,η_e 100%,1.0041,TTT,Grouting fullness 60% (40% top void),0.77,PPP,0.774,0.6779,P,-9.6,Greater than linear sum (extra loss > 3%),False,GT-E0-B100 mean,
+31,GuoT2022,Parallel eccentricity + middle void,S8-PX-42-1,Wall-contact eccentricity,0.9862,PT,Middle void 3 d_b,0.9464,PP,0.9326,0.9871,P,5.5,Less than linear sum (difference > +3%),False,S1 mean,Middle-void single control taken from S6-42 (2.5 mm thickness)
+32,GuoT2022,Parallel eccentricity + middle void,S8-PX-42-2,Wall-contact eccentricity,0.9862,PT,Middle void 3 d_b,0.9464,PP,0.9326,0.992,P,5.9,Less than linear sum (difference > +3%),False,S1 mean,Middle-void single control taken from S6-42 (2.5 mm thickness)

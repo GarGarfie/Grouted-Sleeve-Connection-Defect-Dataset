@@ -1,0 +1,16 @@
+record_id,study_id,loading_protocol,defect_configuration,R_fust_ambient_vs_ambient_ctrl,mode_ambient,R_fust_cold_vs_ambient_ctrl,R_fust_cold_vs_cold_ctrl,mode_cold,cold_minus_ambient_pct
+1,ZhaoGD2025,Monotonic tension (U),ZB1d,,,1.001,0.995,T,
+2,ZhaoGD2025,Monotonic tension (U),ZB2d,0.983,P,1.009,1.002,T,2.6
+3,ZhaoGD2025,Monotonic tension (U),ZB3d,0.948,P,0.965,0.959,P,1.7
+4,ZhaoGD2025,Monotonic tension (U),DB1d,,,1.027,1.021,T,
+5,ZhaoGD2025,Monotonic tension (U),DB2d,1.001,T,1.002,0.996,T,0.1
+6,ZhaoGD2025,Monotonic tension (U),DB3d,1.022,T,1.002,0.995,P,-2.1
+7,ZhaoGD2025,Monotonic tension (U),DB0.5d + ZB0.5d,,,1.023,1.016,T,
+8,ZhaoGD2025,Monotonic tension (U),DB1d + ZB1d,1.017,T,1.005,0.998,T,-1.2
+9,ZhaoGD2025,Monotonic tension (U),DB1.5d + ZB1.5d,1.009,P,1.027,1.021,P,1.9
+10,ZhaoGD2025,High-stress cyclic tension-compression (C),ZB2d,0.992,P,0.979,0.972,P,-1.3
+11,ZhaoGD2025,High-stress cyclic tension-compression (C),ZB3d,0.893,P,0.901,0.896,P,0.9
+12,ZhaoGD2025,High-stress cyclic tension-compression (C),DB2d,0.978,T,1.005,0.999,T,2.7
+13,ZhaoGD2025,High-stress cyclic tension-compression (C),DB3d,0.973,T,0.989,0.982,T,1.5
+14,ZhaoGD2025,High-stress cyclic tension-compression (C),DB1d + ZB1d,0.987,T,0.986,0.98,T,-0.1
+15,ZhaoGD2025,High-stress cyclic tension-compression (C),DB1.5d + ZB1.5d,0.975,P,0.991,0.985,P,1.7

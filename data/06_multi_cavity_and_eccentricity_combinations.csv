@@ -1,0 +1,25 @@
+record_id,study_id,combination_group,combined_specimen_desc,R_fust_combined,mode_combined,reference_single_1,R_fust_single_1,mode_single_1,reference_single_2,R_fust_single_2,mode_single_2,combined_minus_single1_pct,control_specimen_id,note
+1,ZhaoGD2025,Multi-cavity combination,"NT-U DB1d+ZB1d (same rebar, total 2 d_b)",1.017,T,Single bottom void DB2d,1.0014,T,Single middle void ZB2d,0.983,P,,NT-U,
+2,ZhaoGD2025,Multi-cavity combination,"NT-U DB1.5d+ZB1.5d (same rebar, total 3 d_b)",1.0089,P,Single bottom void DB3d,1.0222,T,Single middle void ZB3d,0.9482,P,,NT-U,
+3,ZhaoGD2025,Multi-cavity combination,"NT-C DB1d+ZB1d (same rebar, total 2 d_b)",0.9869,T,Single bottom void DB2d,0.978,T,Single middle void ZB2d,0.9918,P,,NT-U,No intact cyclic control; normalized by same-temperature monotonic control (U)
+4,ZhaoGD2025,Multi-cavity combination,"NT-C DB1.5d+ZB1.5d (same rebar, total 3 d_b)",0.9746,P,Single bottom void DB3d,0.9734,T,Single middle void ZB3d,0.8926,P,,NT-U,No intact cyclic control; normalized by same-temperature monotonic control (U)
+5,ZhaoGD2025,Multi-cavity combination,"LT-U DB0.5d+ZB0.5d (same rebar, total 1 d_b)",1.016,T,Single bottom void DB1d,1.0207,T,Single middle void ZB1d,0.9946,T,,LT-U,
+6,ZhaoGD2025,Multi-cavity combination,"LT-U DB1d+ZB1d (same rebar, total 2 d_b)",0.9981,T,Single bottom void DB2d,0.996,T,Single middle void ZB2d,1.0021,T,,LT-U,
+7,ZhaoGD2025,Multi-cavity combination,"LT-U DB1.5d+ZB1.5d (same rebar, total 3 d_b)",1.0209,P,Single bottom void DB3d,0.9951,P,Single middle void ZB3d,0.959,P,,LT-U,
+8,ZhaoGD2025,Multi-cavity combination,"LT-C DB1d+ZB1d (same rebar, total 2 d_b)",0.9797,T,Single bottom void DB2d,0.999,T,Single middle void ZB2d,0.9724,P,,LT-U,No intact cyclic control; normalized by same-temperature monotonic control (U)
+9,ZhaoGD2025,Multi-cavity combination,"LT-C DB1.5d+ZB1.5d (same rebar, total 3 d_b)",0.9851,P,Single bottom void DB3d,0.9824,T,Single middle void ZB3d,0.8956,P,,LT-U,No intact cyclic control; normalized by same-temperature monotonic control (U)
+10,Espoir2022b,Multi-cavity combination,IV-14-1d top + bottom voids (upper and lower rebars separately),1.0383,T,Single bottom void I-14-1d,1.0341,T,,,,,F-14,No single top-void control reported in source study
+11,Espoir2022b,Multi-cavity combination,VII-14-1d bottom + rebar-end voids (upper and lower rebars separately),1.0171,T,Single bottom void I-14-1d,1.0341,T,Single rebar-end void II-14-1d,0.9976,T,,F-14,End void VII on upper rebar vs II on lower rebar (position-matched)
+12,Espoir2022b,Multi-cavity combination,IV-14-2d top + bottom voids (upper and lower rebars separately),1.0406,T,Single bottom void I-14-2d,1.0339,T,,,,,F-14,No single top-void control reported in source study
+13,Espoir2022b,Multi-cavity combination,VII-14-2d bottom + rebar-end voids (upper and lower rebars separately),1.0171,T,Single bottom void I-14-2d,1.0339,T,Single rebar-end void II-14-2d,1.0353,T,,F-14,End void VII on upper rebar vs II on lower rebar (position-matched)
+14,Espoir2022b,Multi-cavity combination,IV-14-3d top + bottom voids (upper and lower rebars separately),1.006,T,Single bottom void I-14-3d,1.0284,P,,,,,F-14,No single top-void control reported in source study
+15,Espoir2022b,Multi-cavity combination,VII-14-3d bottom + rebar-end voids (upper and lower rebars separately),1.0128,P,Single bottom void I-14-3d,1.0284,P,Single rebar-end void II-14-3d,1.0221,P,,F-14,End void VII on upper rebar vs II on lower rebar (position-matched)
+16,ZhaoGD2025,Eccentricity combination,NT-U-PZ + ZB2d,0.9935,P,NT-U-ZB2d,0.983,P,,,,1,NT-U,
+17,ZhaoGD2025,Eccentricity combination,NT-U-PZ + DB1d + ZB1d,1.0114,P,NT-U-DB1d + ZB1d,1.017,T,,,,-0.6,NT-U,
+18,ZhaoGD2025,Eccentricity combination,NT-U-PZ + DB2d,1.0065,T,NT-U-DB2d,1.0014,T,,,,0.5,NT-U,
+19,ZhaoGD2025,Eccentricity combination,LT-U-PZ + ZB2d,0.9793,P,LT-U-ZB2d,1.0021,T,,,,-2.3,LT-U,
+20,ZhaoGD2025,Eccentricity combination,LT-U-PZ + DB1d + ZB1d,0.9805,P,LT-U-DB1d + ZB1d,0.9981,T,,,,-1.8,LT-U,
+21,ZhaoGD2025,Eccentricity combination,LT-U-PZ + DB2d,1.024,T,LT-U-DB2d,0.996,T,,,,2.8,LT-U,
+22,YangY2023,Eccentricity combination,PM-160,0.9765,T,No concentric short-anchorage control,,,,,,,BM,
+23,YangY2023,Eccentricity combination,PM-140,0.9726,T,No concentric short-anchorage control,,,,,,,BM,
+24,YangY2023,Eccentricity combination,PM-120,0.9076,P,No concentric short-anchorage control,,,,,,,BM,

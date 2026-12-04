@@ -1,0 +1,34 @@
+record_id,study_id,grout_series,defect_type,specimen_id,l_res_over_db,f_cu_MPa,R_fust,failure_mode,control_specimen_id
+1,Yang2025,W/B 0.12,Control (full grout),FG-0.12-I,8,89.5,1,T,FG-0.12-I
+2,Yang2025,W/B 0.12,Rebar-end void (ED),ED(2d)-0.12-I,6,89.5,0.925,P,FG-0.12-I
+3,Yang2025,W/B 0.12,Rebar-end void (ED),ED(4d)-0.12-I,4,89.5,0.5811,P,FG-0.12-I
+4,Yang2025,W/B 0.12,Middle void (MD),MD(2d)-0.12-I,6,89.5,0.8576,P,FG-0.12-I
+5,Yang2025,W/B 0.12,Middle void (MD),MD(4d)-0.12-I,4,89.5,0.6705,P,FG-0.12-I
+6,Yang2025,W/B 0.12,Uniform void (UD),UD(2d)-0.12-I,6,89.5,0.8535,P,FG-0.12-I
+7,Yang2025,W/B 0.12,Uniform void (UD),UD(4d)-0.12-I,4,89.5,0.6619,P,FG-0.12-I
+8,Yang2025,W/B 0.16,Control (full grout),FG-0.16-I,8,52.58,0.9657,T,FG-0.12-I
+9,Yang2025,W/B 0.16,Rebar-end void (ED),ED(2d)-0.16-I,6,52.58,0.9248,P,FG-0.12-I
+10,Yang2025,W/B 0.16,Rebar-end void (ED),ED(4d)-0.16-I,4,52.58,0.4417,P,FG-0.12-I
+11,Yang2025,W/B 0.16,Middle void (MD),MD(2d)-0.16-I,6,52.58,0.8571,P,FG-0.12-I
+12,Yang2025,W/B 0.16,Middle void (MD),MD(4d)-0.16-I,4,52.58,0.4583,P,FG-0.12-I
+13,Yang2025,W/B 0.16,Uniform void (UD),UD(2d)-0.16-I,6,52.58,0.7737,P,FG-0.12-I
+14,Yang2025,W/B 0.16,Uniform void (UD),UD(4d)-0.16-I,4,52.58,0.5615,P,FG-0.12-I
+15,Yang2025,W/B 0.20,Control (full grout),FG-0.20-I,8,33.03,0.9455,P,FG-0.12-I
+16,Yang2025,W/B 0.20,Rebar-end void (ED),ED(2d)-0.20-I,6,33.03,0.5763,P,FG-0.12-I
+17,Yang2025,W/B 0.20,Rebar-end void (ED),ED(4d)-0.20-I,4,33.03,0.2813,P,FG-0.12-I
+18,Yang2025,W/B 0.20,Middle void (MD),MD(2d)-0.20-I,6,33.03,0.8092,P,FG-0.12-I
+19,Yang2025,W/B 0.20,Middle void (MD),MD(4d)-0.20-I,4,33.03,0.3875,P,FG-0.12-I
+20,Yang2025,W/B 0.20,Uniform void (UD),UD(2d)-0.20-I,6,33.03,0.3554,P,FG-0.12-I
+21,Yang2025,W/B 0.20,Uniform void (UD),UD(4d)-0.20-I,4,33.03,0.4437,P,FG-0.12-I
+22,WangT2022,C85,Insufficient anchorage,G14B4C85,4,86.4,0.7534,P,G14B8C85
+23,WangT2022,C85,Insufficient anchorage,G14B5C85,5,86.4,0.914,P,G14B8C85
+24,WangT2022,C85,Insufficient anchorage,G14B6C85,6,86.4,0.9873,T,G14B8C85
+25,WangT2022,C85,Insufficient anchorage,G14B8C85,8,86.4,1,T,G14B8C85
+26,WangT2022,C70,Insufficient anchorage,G14B4C70,4,72.1,0.6425,P,G14B8C85
+27,WangT2022,C70,Insufficient anchorage,G14B5C70,5,72.1,0.7794,P,G14B8C85
+28,WangT2022,C70,Insufficient anchorage,G14B6C70,6,72.1,0.919,P,G14B8C85
+29,WangT2022,C70,Insufficient anchorage,G14B8C70,8,72.1,0.9904,T,G14B8C85
+30,WangT2022,C50,Insufficient anchorage,G14B4C50,4,51.5,0.5442,P,G14B8C85
+31,WangT2022,C50,Insufficient anchorage,G14B5C50,5,51.5,0.7392,P,G14B8C85
+32,WangT2022,C50,Insufficient anchorage,G14B6C50,6,51.5,0.812,P,G14B8C85
+33,WangT2022,C50,Insufficient anchorage,G14B8C50,8,51.5,0.9406,P,G14B8C85

@@ -1,0 +1,41 @@
+group_id,study_id,loading_protocol,sleeve_type,is_cold_curing,defect_ratio_pct,num_defect_types,severity_ranking_low_to_high,most_severe_defect_type,max_minus_min_R_fust
+1,Chen2022,Monotonic tension,HGS,False,29.2,4,Middle void 0.905(PPP) < Uniform void 0.908(PPPPPP) < Local unilateral/Inclined void 0.957(PPPPPP) < Rebar-end void 0.986(PPP),Middle void,0.081
+2,Espoir2022b,Monotonic tension,FGS,False,12.5,3,Rebar-end void 1.019(TT) < Middle void 1.023(TT) < Bottom void 1.034(T),Rebar-end void,0.015
+3,Espoir2022b,Monotonic tension,FGS,False,25,3,Middle void 1.014(PT) < Bottom void 1.034(T) < Rebar-end void 1.038(TT),Middle void,0.024
+4,Espoir2022b,Monotonic tension,FGS,False,37.5,3,Middle void 0.878(PP) < Rebar-end void 1.027(PP) < Bottom void 1.028(P),Middle void,0.15
+5,Guo2020,Monotonic tension,HGS,False,20,2,Grouting density 0.935(PPP) < Top void 0.955(TT),Grouting density defect,0.02
+6,GuoT2022,Monotonic tension,FGS,False,25,3,Uniform void 0.932(PP) < Middle void 0.937(PP) < Bottom void 1.003(TT),Uniform void,0.07
+7,GuoT2022,Monotonic tension,FGS,False,37.5,3,Uniform void 0.865(PP) < Middle void 0.956(PPPPPPPP) < Bottom void 0.969(TT),Uniform void,0.104
+8,LiuQZ2022,Monotonic tension,HGS,False,10,2,Lateral void 0.986(T) < Circumferential void 0.998(T),Lateral void,0.013
+9,LiuQZ2022,High-stress and large-deformation cyclic,HGS,False,10,2,Lateral void 0.984(T) < Circumferential void 0.997(T),Lateral void,0.013
+10,LiuQZ2022,Monotonic tension,HGS,False,40,2,Lateral void 0.778(P) < Circumferential void 0.959(P),Lateral void,0.181
+11,LiuQZ2022,High-stress and large-deformation cyclic,HGS,False,40,2,Lateral void 0.671(P) < Circumferential void 0.840(P),Lateral void,0.169
+12,LiuQZ2022,Monotonic tension,HGS,False,50,2,Lateral void 0.495(P) < Circumferential void 0.850(P),Lateral void,0.355
+13,LiuQZ2022,High-stress and large-deformation cyclic,HGS,False,50,2,Lateral void 0.485(P) < Circumferential void 0.733(P),Lateral void,0.248
+14,LiuQZ2024,High-stress and large-deformation cyclic,HGS,False,10,2,Lateral void 0.981(T) < Circumferential void 1.000(T),Lateral void,0.019
+15,LiuQZ2024,High-stress and large-deformation cyclic,HGS,False,20,2,Lateral void 0.974(P) < Circumferential void 0.992(T),Lateral void,0.018
+16,LiuQZ2024,High-stress and large-deformation cyclic,HGS,False,30,2,Lateral void 0.894(P) < Circumferential void 0.997(P),Lateral void,0.102
+17,LiuQZ2024,High-stress and large-deformation cyclic,HGS,False,40,2,Lateral void 0.677(P) < Circumferential void 0.849(P),Lateral void,0.172
+18,Qiao2025,Monotonic tension,HGS,True,12.5,3,Rebar-end void 0.989(T) < Middle void 0.992(T) < Uniform void 1.005(T),Rebar-end void,0.016
+19,Qiao2025,Monotonic tension,HGS,True,25,3,Rebar-end void 0.983(T) < Middle void 0.991(T) < Uniform void 1.003(T),Rebar-end void,0.02
+20,Qiao2025,Monotonic tension,HGS,True,37.5,3,Middle void 0.929(P) < Uniform void 0.949(P) < Rebar-end void 0.986(T),Middle void,0.058
+21,Qiao2025,Monotonic tension,HGS,True,50,3,Uniform void 0.840(P) < Middle void 0.852(P) < Rebar-end void 0.942(P),Uniform void,0.103
+22,Ren2023,Monotonic tension,FGS,False,29.2,4,Middle void 0.896(P) < Uniform void 0.913(PP) < Rebar-end void 0.977(P) < Local unilateral/Inclined void 0.995(PP),Middle void,0.098
+23,Yang2025,Repeated tension,HGS,False,12.5,3,Middle void 0.961(P) < Uniform void 0.969(P) < Rebar-end void 0.980(T),Middle void,0.019
+24,Yang2025,Repeated tension,HGS,False,25,3,Uniform void 0.853(P) < Middle void 0.858(P) < Rebar-end void 0.925(P),Uniform void,0.072
+25,Yang2025,Monotonic tension,HGS,False,25,3,Uniform void 0.883(P) < Rebar-end void 0.968(P) < Middle void 0.980(P),Uniform void,0.096
+26,Yang2025,Repeated tension,HGS,False,37.5,3,Rebar-end void 0.841(P) < Middle void 0.853(P) < Uniform void 0.853(P),Rebar-end void,0.011
+27,Yang2025,Repeated tension,HGS,False,50,3,Rebar-end void 0.581(P) < Uniform void 0.662(P) < Middle void 0.670(P),Rebar-end void,0.089
+28,YangY2023,Monotonic tension,FGS,False,25,3,Rebar-end void 0.935(T) < Bottom void 0.955(T) < Uniform void 0.956(T),Rebar-end void,0.021
+29,YangY2023,Monotonic tension,FGS,False,37.5,3,Rebar-end void 0.869(P) < Uniform void 0.940(PT) < Bottom void 0.972(T),Rebar-end void,0.104
+30,YangY2023,Monotonic tension,FGS,False,50,3,Rebar-end void 0.847(P) < Bottom void 0.886(P) < Uniform void 0.919(PP),Rebar-end void,0.072
+31,Zhao2023,Monotonic tension,FGS,False,37.5,2,Circumferential void 0.969(PPPPPPPPPPPPPPPPPPPTTTTT) < Top void 0.976(P),Circumferential void,0.007
+32,ZhaoGD2025,Monotonic tension,HGS,True,12.5,2,Middle void 0.995(T) < Bottom void 1.021(T),Middle void,0.026
+33,ZhaoGD2025,Monotonic tension,HGS,True,25,2,Bottom void 0.996(T) < Middle void 1.002(T),Bottom void,0.006
+34,ZhaoGD2025,Monotonic tension,HGS,False,25,2,Middle void 0.983(P) < Bottom void 1.001(T),Middle void,0.018
+35,ZhaoGD2025,High-stress cyclic tension-compression,HGS,False,25,2,Bottom void 0.978(T) < Middle void 0.992(P),Bottom void,0.014
+36,ZhaoGD2025,High-stress cyclic tension-compression,HGS,True,25,2,Middle void 0.972(P) < Bottom void 0.999(T),Middle void,0.027
+37,ZhaoGD2025,Monotonic tension,HGS,True,37.5,2,Middle void 0.959(P) < Bottom void 0.995(P),Middle void,0.036
+38,ZhaoGD2025,Monotonic tension,HGS,False,37.5,2,Middle void 0.948(P) < Bottom void 1.022(T),Middle void,0.074
+39,ZhaoGD2025,High-stress cyclic tension-compression,HGS,False,37.5,2,Middle void 0.893(P) < Bottom void 0.973(T),Middle void,0.081
+40,ZhaoGD2025,High-stress cyclic tension-compression,HGS,True,37.5,2,Middle void 0.896(P) < Bottom void 0.982(T),Middle void,0.087

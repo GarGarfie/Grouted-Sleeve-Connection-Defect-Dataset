@@ -1,0 +1,105 @@
+record_id,study_id,specimen_id,manuscript_section,loading_protocol,defect_ratio_pct,observed_mode,R_fust_observed,R_fust_predicted_LiuQZ2022
+1,Zhang2022,D18-90%,4.2,Monotonic tension,10,T,0.9248,0.9929
+2,Zhang2022,D18-70%,4.2,Monotonic tension,30,P,0.7113,0.9607
+3,Zhang2022,D18-50%,4.2,Monotonic tension,50,P,0.5521,0.5047
+4,Wu2024,MT-90-1,4.2,Monotonic tension,10,T,0.9351,0.9929
+5,Wu2024,MT-90-2,4.2,Monotonic tension,10,T,0.916,0.9929
+6,Wu2024,MT-90-3,4.2,Monotonic tension,10,T,1.0332,0.9929
+7,Wu2024,MT-80-1,4.2,Monotonic tension,20,P,0.9512,0.9798
+8,Wu2024,MT-80-2,4.2,Monotonic tension,20,P,0.9528,0.9798
+9,Wu2024,MT-80-3,4.2,Monotonic tension,20,P,0.9673,0.9798
+10,Wu2024,MT-70-1,4.2,Monotonic tension,30,P,0.7128,0.9607
+11,Wu2024,MT-70-2,4.2,Monotonic tension,30,P,0.7034,0.9607
+12,Wu2024,MT-70-3,4.2,Monotonic tension,30,P,0.7608,0.9607
+13,Wu2024,MT-60-1,4.2,Monotonic tension,40,P,0.4228,0.7857
+14,Wu2024,MT-60-2,4.2,Monotonic tension,40,P,0.4137,0.7857
+15,Wu2024,MT-60-3,4.2,Monotonic tension,40,P,0.3866,0.7857
+16,Wu2024,MT-50-1,4.2,Monotonic tension,50,P,0.1636,0.5047
+17,Wu2024,MT-50-2,4.2,Monotonic tension,50,P,0.13,0.5047
+18,Wu2024,MT-50-3,4.2,Monotonic tension,50,P,0.1605,0.5047
+19,Wu2024,LD-90-1,4.2,Large-deformation cyclic tension-compression,10,T,0.9917,0.9863
+20,Wu2024,LD-90-2,4.2,Large-deformation cyclic tension-compression,10,T,1.0064,0.9863
+21,Wu2024,LD-90-3,4.2,Large-deformation cyclic tension-compression,10,T,1.0009,0.9863
+22,Wu2024,LD-80-1,4.2,Large-deformation cyclic tension-compression,20,P,0.9839,0.9706
+23,Wu2024,LD-80-2,4.2,Large-deformation cyclic tension-compression,20,T,0.9935,0.9706
+24,Wu2024,LD-80-3,4.2,Large-deformation cyclic tension-compression,20,P,0.9982,0.9706
+25,Wu2024,LD-70-1,4.2,Large-deformation cyclic tension-compression,30,P,0.7513,0.9529
+26,Wu2024,LD-70-2,4.2,Large-deformation cyclic tension-compression,30,P,0.7757,0.9529
+27,Wu2024,LD-70-3,4.2,Large-deformation cyclic tension-compression,30,P,0.8185,0.9529
+28,Wu2024,LD-60-1,4.2,Large-deformation cyclic tension-compression,40,P,0.3714,0.6861
+29,Wu2024,LD-60-2,4.2,Large-deformation cyclic tension-compression,40,P,0.6074,0.6861
+30,Wu2024,LD-60-3,4.2,Large-deformation cyclic tension-compression,40,P,0.4177,0.6861
+31,LiuQZ2024,A-10,4.2,High-stress and large-deformation cyclic,10,T,0.9806,0.9863
+32,LiuQZ2024,A-20,4.2,High-stress and large-deformation cyclic,20,P,0.9737,0.9706
+33,LiuQZ2024,A-30,4.2,High-stress and large-deformation cyclic,30,P,0.8945,0.9529
+34,LiuQZ2024,A-40,4.2,High-stress and large-deformation cyclic,40,P,0.6769,0.6861
+35,LiuQZ2024,B-10,4.8,High-stress and large-deformation cyclic,10,T,0.9996,0.994
+36,LiuQZ2024,B-20,4.8,High-stress and large-deformation cyclic,20,T,0.992,0.988
+37,LiuQZ2024,B-30,4.8,High-stress and large-deformation cyclic,30,P,0.9966,0.982
+38,LiuQZ2024,B-40,4.8,High-stress and large-deformation cyclic,40,P,0.849,0.8535
+39,Li2025,MT18-S10-20,4.2,Monotonic tension,10,T,1.0028,0.9929
+40,Li2025,MT18-S15-20,4.2,Monotonic tension,15,T,1.0041,0.9871
+41,Li2025,MT18-S20-20,4.2,Monotonic tension,20,T,1.0009,0.9798
+42,Li2025,MT18-S25-20,4.2,Monotonic tension,25,T,1.0069,0.971
+43,Li2025,MT18-S30-20,4.2,Monotonic tension,30,P,0.858,0.9607
+44,LiuQZ2025,J-T20-A10-1,4.2,Monotonic tension,10,T,0.9806,0.9929
+45,LiuQZ2025,J-T20-A10-2,4.2,Monotonic tension,10,T,1.0018,0.9929
+46,LiuQZ2025,J-T20-A10-3,4.2,Monotonic tension,10,T,0.9858,0.9929
+47,LiuQZ2025,J-T20-A20-1,4.2,Monotonic tension,20,P,0.9744,0.9798
+48,LiuQZ2025,J-T20-A20-2,4.2,Monotonic tension,20,P,0.9758,0.9798
+49,LiuQZ2025,J-T20-A20-3,4.2,Monotonic tension,20,P,0.978,0.9798
+50,LiuQZ2025,D-T20-A10-1,4.2,Impact tension,10,T,1.0023,0.9929
+51,LiuQZ2025,D-T20-A10-2,4.2,Impact tension,10,T,0.9931,0.9929
+52,LiuQZ2025,D-T20-A10-3,4.2,Impact tension,10,T,0.9819,0.9929
+53,LiuQZ2025,D-T20-A20-1,4.2,Impact tension,20,P,0.959,0.9798
+54,LiuQZ2025,D-T20-A20-2,4.2,Impact tension,20,P,0.9628,0.9798
+55,LiuQZ2025,D-T20-A20-3,4.2,Impact tension,20,P,0.9583,0.9798
+56,Zhao2023,2D-B-1-1,4.8,Monotonic tension,25,T,0.9752,0.9958
+57,Zhao2023,2D-B-1-2,4.8,Monotonic tension,25,T,0.9645,0.9958
+58,Zhao2023,2D-B-1-3,4.8,Monotonic tension,25,T,0.9667,0.9958
+59,Zhao2023,2D-B-1-4,4.8,Monotonic tension,25,T,0.9759,0.9958
+60,Zhao2023,2D-B-2-1,4.8,Monotonic tension,25,T,0.9709,0.9958
+61,Zhao2023,2D-B-2-2,4.8,Monotonic tension,25,T,0.9709,0.9958
+62,Zhao2023,2D-C-1-1,4.8,Monotonic tension,25,T,0.9885,0.9958
+63,Zhao2023,2D-C-1-2,4.8,Monotonic tension,25,T,0.9875,0.9958
+64,Zhao2023,2D-C-1-3,4.8,Monotonic tension,25,T,0.9948,0.9958
+65,Zhao2023,2D-C-1-4,4.8,Monotonic tension,25,T,0.9925,0.9958
+66,Zhao2023,2D-C-2-1,4.8,Monotonic tension,25,T,0.9967,0.9958
+67,Zhao2023,2D-C-2-2,4.8,Monotonic tension,25,T,0.9859,0.9958
+68,Zhao2023,3D-B-1-1,4.8,Monotonic tension,37.5,P,0.9166,0.972
+69,Zhao2023,3D-B-1-2,4.8,Monotonic tension,37.5,P,0.9638,0.972
+70,Zhao2023,3D-B-1-3,4.8,Monotonic tension,37.5,P,0.978,0.972
+71,Zhao2023,3D-B-1-4,4.8,Monotonic tension,37.5,T,0.9938,0.972
+72,Zhao2023,3D-B-1-5,4.8,Monotonic tension,37.5,P,0.9767,0.972
+73,Zhao2023,3D-B-1-6,4.8,Monotonic tension,37.5,P,0.9483,0.972
+74,Zhao2023,3D-C-1-1,4.8,Monotonic tension,37.5,P,0.9747,0.972
+75,Zhao2023,3D-C-1-2,4.8,Monotonic tension,37.5,P,0.9727,0.972
+76,Zhao2023,3D-C-1-3,4.8,Monotonic tension,37.5,P,0.9793,0.972
+77,Zhao2023,3D-C-1-4,4.8,Monotonic tension,37.5,T,0.9869,0.972
+78,Zhao2023,3D-C-1-5,4.8,Monotonic tension,37.5,T,0.9938,0.972
+79,Zhao2023,3D-C-1-6,4.8,Monotonic tension,37.5,P,0.9785,0.972
+80,Zhao2023,3D-B-2-1,4.8,Monotonic tension,37.5,P,0.9606,0.972
+81,Zhao2023,3D-B-2-2,4.8,Monotonic tension,37.5,P,0.9709,0.972
+82,Zhao2023,3D-B-2-3,4.8,Monotonic tension,37.5,P,0.9793,0.972
+83,Zhao2023,3D-B-2-4,4.8,Monotonic tension,37.5,T,0.9885,0.972
+84,Zhao2023,3D-B-2-5,4.8,Monotonic tension,37.5,P,0.9536,0.972
+85,Zhao2023,3D-C-2-1,4.8,Monotonic tension,37.5,P,0.9751,0.972
+86,Zhao2023,3D-C-2-2,4.8,Monotonic tension,37.5,P,0.9616,0.972
+87,Zhao2023,3D-C-2-3,4.8,Monotonic tension,37.5,P,0.9817,0.972
+88,Zhao2023,3D-C-2-4,4.8,Monotonic tension,37.5,T,0.9901,0.972
+89,Zhao2023,3D-C-2-5,4.8,Monotonic tension,37.5,P,0.9536,0.972
+90,Zhao2023,3D-B-3-3,4.8,Monotonic tension,37.5,P,0.9148,0.972
+91,Zhao2023,3D-C-3-3,4.8,Monotonic tension,37.5,P,0.9738,0.972
+92,LiuQZ2022,A-10-1~3,4.2,Monotonic tension,10,T,0.9855,0.9929
+93,LiuQZ2022,A-40-1~3,4.2,Monotonic tension,40,P,0.7776,0.7857
+94,LiuQZ2022,A-50-2~3,4.2,Monotonic tension,50,P,0.4954,0.5047
+95,LiuQZ2022,A-10-4~9,4.2,High-stress and large-deformation cyclic,10,T,0.9835,0.9863
+96,LiuQZ2022,A-30-4~9,4.2,High-stress and large-deformation cyclic,30,P,0.8995,0.9529
+97,LiuQZ2022,A-40-4~9,4.2,High-stress and large-deformation cyclic,40,P,0.6714,0.6861
+98,LiuQZ2022,B-10-1~3,4.8,Monotonic tension,10,T,0.9981,0.9983
+99,LiuQZ2022,B-20-1~3,4.8,Monotonic tension,20,T,0.9961,0.9966
+100,LiuQZ2022,B-40-1~3,4.8,Monotonic tension,40,P,0.9588,0.9566
+101,LiuQZ2022,B-50-1~3,4.8,Monotonic tension,50,P,0.8501,0.8563
+102,LiuQZ2022,B-10-4~9,4.8,High-stress and large-deformation cyclic,10,T,0.9966,0.994
+103,LiuQZ2022,B-40-4~9,4.8,High-stress and large-deformation cyclic,40,P,0.8402,0.8535
+104,LiuQZ2022,B-50-4~9,4.8,High-stress and large-deformation cyclic,50,P,0.7329,0.725

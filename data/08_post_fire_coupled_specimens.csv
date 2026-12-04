@@ -1,0 +1,84 @@
+record_id,study_id,specimen_id,loading_group,loading_protocol,defect_type,exposure_temp_C,defect_ratio_pct,R_fust_ambient_ctrl,R_fust_same_temp_ctrl,failure_mode,control_specimen_id,note
+1,Li2025,MT18-0-20,Monotonic tension,Monotonic tension,Lateral void,20,0,1,1,T,MT18-0-20,
+2,Li2025,MT18-S10-20,Monotonic tension,Monotonic tension,Lateral void,20,10,1.0028,1.0028,T,MT18-0-20,
+3,Li2025,MT18-S15-20,Monotonic tension,Monotonic tension,Lateral void,20,15,1.0041,1.0041,T,MT18-0-20,
+4,Li2025,MT18-S20-20,Monotonic tension,Monotonic tension,Lateral void,20,20,1.0009,1.0009,T,MT18-0-20,
+5,Li2025,MT18-S25-20,Monotonic tension,Monotonic tension,Lateral void,20,25,1.0069,1.0069,T,MT18-0-20,
+6,Li2025,MT18-S30-20,Monotonic tension,Monotonic tension,Lateral void,20,30,0.858,0.858,P,MT18-0-20,
+7,Li2025,MT18-0-200,Monotonic tension,Monotonic tension,Lateral void,200,0,1.0014,1,T,MT18-0-20,
+8,Li2025,MT18-S10-200,Monotonic tension,Monotonic tension,Lateral void,200,10,1.0056,1.0042,T,MT18-0-20,
+9,Li2025,MT18-S15-200,Monotonic tension,Monotonic tension,Lateral void,200,15,1.0106,1.0092,T,MT18-0-20,
+10,Li2025,MT18-S20-200,Monotonic tension,Monotonic tension,Lateral void,200,20,0.9461,0.9448,P,MT18-0-20,
+11,Li2025,MT18-S25-200,Monotonic tension,Monotonic tension,Lateral void,200,25,0.9299,0.9286,P,MT18-0-20,
+12,Li2025,MT18-S30-200,Monotonic tension,Monotonic tension,Lateral void,200,30,0.8291,0.8279,P,MT18-0-20,
+13,Li2025,MT18-0-400,Monotonic tension,Monotonic tension,Lateral void,400,0,1.0209,1,T,MT18-0-20,
+14,Li2025,MT18-S10-400,Monotonic tension,Monotonic tension,Lateral void,400,10,1.0041,0.9836,T,MT18-0-20,
+15,Li2025,MT18-S15-400,Monotonic tension,Monotonic tension,Lateral void,400,15,0.9711,0.9512,P,MT18-0-20,
+16,Li2025,MT18-S20-400,Monotonic tension,Monotonic tension,Lateral void,400,20,0.9209,0.9021,P,MT18-0-20,
+17,Li2025,MT18-S25-400,Monotonic tension,Monotonic tension,Lateral void,400,25,0.8069,0.7904,P,MT18-0-20,
+18,Li2025,MT18-S30-400,Monotonic tension,Monotonic tension,Lateral void,400,30,0.7765,0.7606,P,MT18-0-20,
+19,Li2025,MT18-0-600,Monotonic tension,Monotonic tension,Lateral void,600,0,0.917,1,P,MT18-0-20,
+20,Li2025,MT18-S10-600,Monotonic tension,Monotonic tension,Lateral void,600,10,0.889,0.9695,P,MT18-0-20,
+21,Li2025,MT18-S15-600,Monotonic tension,Monotonic tension,Lateral void,600,15,0.8113,0.8848,P,MT18-0-20,
+22,Li2025,MT18-S20-600,Monotonic tension,Monotonic tension,Lateral void,600,20,0.7404,0.8075,P,MT18-0-20,
+23,Li2025,MT18-S25-600,Monotonic tension,Monotonic tension,Lateral void,600,25,0.6237,0.6802,P,MT18-0-20,
+24,Li2025,MT18-S30-600,Monotonic tension,Monotonic tension,Lateral void,600,30,0.5532,0.6033,P,MT18-0-20,
+25,LiuQZ2025,J-T20-C0-1,Static monotonic tension,Monotonic tension,Lateral void,20,0,0.9853,0.9853,T,J-T20-C0 mean,
+26,LiuQZ2025,J-T20-C0-2,Static monotonic tension,Monotonic tension,Lateral void,20,0,1.002,1.002,T,J-T20-C0 mean,
+27,LiuQZ2025,J-T20-C0-3,Static monotonic tension,Monotonic tension,Lateral void,20,0,1.0126,1.0126,T,J-T20-C0 mean,
+28,LiuQZ2025,J-T20-A10-1,Static monotonic tension,Monotonic tension,Lateral void,20,10,0.9806,0.9806,T,J-T20-C0 mean,
+29,LiuQZ2025,J-T20-A10-2,Static monotonic tension,Monotonic tension,Lateral void,20,10,1.0018,1.0018,T,J-T20-C0 mean,
+30,LiuQZ2025,J-T20-A10-3,Static monotonic tension,Monotonic tension,Lateral void,20,10,0.9858,0.9858,T,J-T20-C0 mean,
+31,LiuQZ2025,J-T20-A20-1,Static monotonic tension,Monotonic tension,Lateral void,20,20,0.9744,0.9744,P,J-T20-C0 mean,
+32,LiuQZ2025,J-T20-A20-2,Static monotonic tension,Monotonic tension,Lateral void,20,20,0.9758,0.9758,P,J-T20-C0 mean,
+33,LiuQZ2025,J-T20-A20-3,Static monotonic tension,Monotonic tension,Lateral void,20,20,0.978,0.978,P,J-T20-C0 mean,
+34,LiuQZ2025,J-T600-C0-1,Static monotonic tension,Monotonic tension,Lateral void,600,0,0.9251,0.9996,P,J-T20-C0 mean,
+35,LiuQZ2025,J-T600-C0-2,Static monotonic tension,Monotonic tension,Lateral void,600,0,0.9326,1.0077,P,J-T20-C0 mean,
+36,LiuQZ2025,J-T600-C0-3,Static monotonic tension,Monotonic tension,Lateral void,600,0,0.9186,0.9926,P,J-T20-C0 mean,
+37,LiuQZ2025,J-T600-A10-1,Static monotonic tension,Monotonic tension,Lateral void,600,10,0.8736,0.944,P,J-T20-C0 mean,
+38,LiuQZ2025,J-T600-A10-2,Static monotonic tension,Monotonic tension,Lateral void,600,10,0.8776,0.9483,P,J-T20-C0 mean,
+39,LiuQZ2025,J-T600-A10-3,Static monotonic tension,Monotonic tension,Lateral void,600,10,0.8725,0.9428,P,J-T20-C0 mean,
+40,LiuQZ2025,J-T600-A20-1,Static monotonic tension,Monotonic tension,Lateral void,600,20,0.8388,0.9064,P,J-T20-C0 mean,
+41,LiuQZ2025,J-T600-A20-2,Static monotonic tension,Monotonic tension,Lateral void,600,20,0.8082,0.8733,P,J-T20-C0 mean,
+42,LiuQZ2025,J-T600-A20-3,Static monotonic tension,Monotonic tension,Lateral void,600,20,0.8245,0.891,P,J-T20-C0 mean,
+43,LiuQZ2025,D-T20-C0-1,Impact tension,Impact tension,Lateral void,20,0,1.0133,1.0133,T,D-T20-C0 mean,
+44,LiuQZ2025,D-T20-C0-2,Impact tension,Impact tension,Lateral void,20,0,0.9811,0.9811,T,D-T20-C0 mean,
+45,LiuQZ2025,D-T20-C0-3,Impact tension,Impact tension,Lateral void,20,0,1.0057,1.0057,T,D-T20-C0 mean,
+46,LiuQZ2025,D-T20-A10-1,Impact tension,Impact tension,Lateral void,20,10,1.0023,1.0023,T,D-T20-C0 mean,
+47,LiuQZ2025,D-T20-A10-2,Impact tension,Impact tension,Lateral void,20,10,0.9931,0.9931,T,D-T20-C0 mean,
+48,LiuQZ2025,D-T20-A10-3,Impact tension,Impact tension,Lateral void,20,10,0.9819,0.9819,T,D-T20-C0 mean,
+49,LiuQZ2025,D-T20-A20-1,Impact tension,Impact tension,Lateral void,20,20,0.959,0.959,P,D-T20-C0 mean,
+50,LiuQZ2025,D-T20-A20-2,Impact tension,Impact tension,Lateral void,20,20,0.9628,0.9628,P,D-T20-C0 mean,
+51,LiuQZ2025,D-T20-A20-3,Impact tension,Impact tension,Lateral void,20,20,0.9583,0.9583,P,D-T20-C0 mean,
+52,LiuQZ2025,D-T600-C0-1,Impact tension,Impact tension,Lateral void,600,0,0.976,1.0007,P,D-T20-C0 mean,
+53,LiuQZ2025,D-T600-C0-2,Impact tension,Impact tension,Lateral void,600,0,0.9806,1.0054,P,D-T20-C0 mean,
+54,LiuQZ2025,D-T600-C0-3,Impact tension,Impact tension,Lateral void,600,0,0.9693,0.9939,P,D-T20-C0 mean,
+55,LiuQZ2025,D-T600-A10-1,Impact tension,Impact tension,Lateral void,600,10,0.9019,0.9248,P,D-T20-C0 mean,
+56,LiuQZ2025,D-T600-A10-2,Impact tension,Impact tension,Lateral void,600,10,0.8902,0.9128,P,D-T20-C0 mean,
+57,LiuQZ2025,D-T600-A10-3,Impact tension,Impact tension,Lateral void,600,10,0.8944,0.917,P,D-T20-C0 mean,
+58,LiuQZ2025,D-T600-A20-1,Impact tension,Impact tension,Lateral void,600,20,0.7957,0.8159,P,D-T20-C0 mean,
+59,LiuQZ2025,D-T600-A20-2,Impact tension,Impact tension,Lateral void,600,20,0.8402,0.8615,P,D-T20-C0 mean,
+60,LiuQZ2025,D-T600-A20-3,Impact tension,Impact tension,Lateral void,600,20,0.8199,0.8407,P,D-T20-C0 mean,
+61,LiuQZ2023,C-0-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Control (defect-free),400,0,0.99,,T,C-0-T0,ISO 834 fire exposure 30 min (peak grout temperature)
+62,LiuQZ2023,A-10-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Lateral void,400,10,0.9791,0.989,M,C-0-T0,ISO 834 fire exposure 30 min (group mean)
+63,LiuQZ2023,A-20-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Lateral void,400,20,0.9591,0.9688,M,C-0-T0,ISO 834 fire exposure 30 min (group mean)
+64,LiuQZ2023,A-30-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Lateral void,400,30,0.8184,0.8266,P,C-0-T0,ISO 834 fire exposure 30 min (group mean)
+65,LiuQZ2023,B-10-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Circumferential void,400,10,0.9818,0.9917,T,C-0-T0,ISO 834 fire exposure 30 min (group mean)
+66,LiuQZ2023,B-20-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Circumferential void,400,20,0.9737,0.9835,M,C-0-T0,ISO 834 fire exposure 30 min (group mean)
+67,LiuQZ2023,B-30-T30-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Circumferential void,400,30,0.9505,0.9601,P,C-0-T0,ISO 834 fire exposure 30 min (group mean)
+68,LiuQZ2023,C-0-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Control (defect-free),640,0,0.9782,,T,C-0-T0,ISO 834 fire exposure 60 min (peak grout temperature)
+69,LiuQZ2023,A-10-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Lateral void,640,10,0.9623,0.9838,M,C-0-T0,ISO 834 fire exposure 60 min (group mean)
+70,LiuQZ2023,A-20-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Lateral void,640,20,0.936,0.9568,P,C-0-T0,ISO 834 fire exposure 60 min (group mean)
+71,LiuQZ2023,A-30-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Lateral void,640,30,0.8029,0.8208,P,C-0-T0,ISO 834 fire exposure 60 min (group mean)
+72,LiuQZ2023,B-10-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Circumferential void,640,10,0.9687,0.9903,T,C-0-T0,ISO 834 fire exposure 60 min (group mean)
+73,LiuQZ2023,B-20-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Circumferential void,640,20,0.955,0.9763,P,C-0-T0,ISO 834 fire exposure 60 min (group mean)
+74,LiuQZ2023,B-30-T60-1~3,Cyclic tension-compression,High-stress and large-deformation cyclic,Circumferential void,640,30,0.8697,0.889,P,C-0-T0,ISO 834 fire exposure 60 min (group mean)
+75,LiuQZ2022,A-10-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Lateral void,20,10,0.9835,,T,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+76,LiuQZ2022,A-20-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Lateral void,20,20,0.9718,,M,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+77,LiuQZ2022,A-30-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Lateral void,20,30,0.8995,,P,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+78,LiuQZ2022,A-40-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Lateral void,20,40,0.6714,,P,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+79,LiuQZ2022,B-10-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Circumferential void,20,10,0.9966,,T,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+80,LiuQZ2022,B-20-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Circumferential void,20,20,0.9883,,M,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+81,LiuQZ2022,B-30-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Circumferential void,20,30,0.9616,,M,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+82,LiuQZ2022,B-40-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Circumferential void,20,40,0.8402,,P,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
+83,LiuQZ2022,B-50-4~9,Cyclic tension-compression (ambient reference),High-stress and large-deformation cyclic,Circumferential void,20,50,0.7329,,P,LiuQZ2022 C-0-4~9,Ambient batch from same research group (group mean)
