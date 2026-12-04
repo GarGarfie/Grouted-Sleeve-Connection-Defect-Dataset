@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset in your research, please cite both the dataset and the associated article."
+message: "If you use this dataset in your research, please cite it using the metadata below."
 type: dataset
 title: "Grouted Sleeve Connection Defect Mechanical Performance Dataset"
 version: "1.0.0"
@@ -16,12 +16,12 @@ license: "CC-BY-4.0"
 repository-code: "https://github.com/GarGarfie/Grouted-Sleeve-Connection-Defect-Dataset"
 abstract: >-
   Structured experimental mechanical performance dataset of defective grouted
-  sleeve (GS) rebar connections synthesized from 41 peer-reviewed experimental
-  studies (2018-2026). Covers single grouting voids, rebar positioning and bond
-  defects, grout material quality defects, same-segment combined defects,
-  post-fire elevated-temperature coupling, cold-curing pairs, and bond-stress
-  model validation records under unified defect taxonomy and control-normalized
-  strength/displacement retention metrics.
+  sleeve (GS) rebar connections compiled from experimental tests. Covers single
+  grouting voids, rebar positioning and bond defects, grout material quality
+  defects, same-segment combined defects, post-fire elevated-temperature
+  coupling, cold-curing pairs, and bond-stress model validation records under
+  unified defect taxonomy and control-normalized strength/displacement retention
+  metrics.
 keywords:
   - grouted sleeve connection
   - precast concrete
@@ -50,21 +50,3 @@ authors:
   - family-names: "Zhang"
     given-names: "Pengcheng"
     affiliation: "Faculty of Safety Engineering, China University of Mining and Technology, Xuzhou, China"
-preferred-citation:
-  type: article
-  title: "Causes, Performance Degradation, and Failure-Mode Transition of Grouted Sleeve Connections with Multiple Defect Types"
-  authors:
-    - family-names: "Xiao"
-      given-names: "Shuoting"
-    - family-names: "Fomin"
-      given-names: "Nikita Igorevich"
-    - family-names: "Xin"
-      given-names: "Haihui"
-    - family-names: "Kolmakova"
-      given-names: "Yulia Dmitrievna"
-    - family-names: "Liu"
-      given-names: "Chong"
-    - family-names: "Zhang"
-      given-names: "Pengcheng"
-  journal: "Materials"
-  year: 2026

@@ -3,9 +3,9 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850210.svg)](https://doi.org/10.5281/zenodo.24850210)
 
-A structured, machine-readable experimental dataset of defective **grouted sleeve (GS)** reinforcing-bar connections compiled from **41 peer-reviewed experimental studies (2018–2026)**. All defect classifications, residual anchorage ratios, and strength/displacement retention metrics have been harmonized onto unified physical definitions to enable cross-study benchmarking, failure-mode boundary calibration, and data-driven performance modeling.
+A structured, machine-readable experimental dataset of defective **grouted sleeve (GS)** reinforcing-bar connections compiled from experimental tests. All defect classifications, residual anchorage ratios, and strength/displacement retention metrics have been harmonized onto unified physical definitions to enable cross-study benchmarking, failure-mode boundary calibration, and data-driven performance modeling.
 
-This dataset accompanies the manuscript:
+This dataset accompanies the manuscript (in preparation):
 
 > **Causes, Performance Degradation, and Failure-Mode Transition of Grouted Sleeve Connections with Multiple Defect Types**
 > Shuoting Xiao\*, Nikita Igorevich Fomin, Haihui Xin, Yulia Dmitrievna Kolmakova, Chong Liu, and Pengcheng Zhang
@@ -46,7 +46,7 @@ Grouted-Sleeve-Connection-Defect-Dataset/
 
 | File | Rows | Scope |
 |---|---:|---|
-| `data/01_single_defect_and_control_specimens.csv` | 791 | 670 single-defect specimens (grouting voids, rebar positioning/bond/thread, grout material quality) + 121 matched defect-free controls across 41 studies |
+| `data/01_single_defect_and_control_specimens.csv` | 791 | 670 single-defect specimens (grouting voids, rebar positioning/bond/thread, grout material quality) + 121 matched defect-free controls |
 | `data/02_within_study_matched_groups.csv` | 40 | Within-study multi-type severity comparison groups tested at identical defect ratios |
 | `data/03_bond_model_validation.csv` | 247 | Length-type defect specimens for bi-uniform bond-stress model and $l_{\mathrm{res}}/d_{\mathrm{b}}$ threshold evaluation |
 | `data/04_lateral_circumferential_model.csv` | 104 | Lateral and circumferential void specimens evaluated against the Liu et al. (2022) bond-reduction model |
@@ -56,7 +56,7 @@ Grouted-Sleeve-Connection-Defect-Dataset/
 | `data/08_post_fire_coupled_specimens.csv` | 83 | Post-fire / elevated-temperature (20–640 °C) specimens coupled with lateral and circumferential voids |
 | `data/09_post_fire_eccentricity_pairs.csv` | 12 | Post-fire concentric vs. eccentric splice pairs across rebar diameters (14–25 mm) |
 | `data/10_cold_curing_coupled_pairs.csv` | 15 | Cold-curing vs. ambient-curing paired grouted sleeve specimens |
-| `data/11_source_study_references.csv` | 41 | Full English bibliographic metadata and verified DOIs for every `study_id` |
+| `data/11_source_study_references.csv` | 41 | Full English bibliographic metadata and DOIs for every `study_id` |
 
 All 11 tables are also bundled into a single formatted workbook: [`Grouted_Sleeve_Connection_Defect_Dataset.xlsx`](Grouted_Sleeve_Connection_Defect_Dataset.xlsx). Full column definitions, units, and categorical codes are documented in [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md).
 
@@ -94,7 +94,7 @@ python scripts/verify_dataset.py
 
 ## Citation
 
-If you use this dataset in your research, machine-learning models, or engineering assessments, please cite both the Zenodo dataset archive (version v1.0.0 DOI: [`10.5281/zenodo.24850210`](https://doi.org/10.5281/zenodo.24850210); all-versions Concept DOI: [`10.5281/zenodo.24850209`](https://doi.org/10.5281/zenodo.24850209)) and the associated manuscript, as well as the original experimental source studies listed in `data/11_source_study_references.csv`:
+If you use this dataset in your research, machine-learning models, or engineering assessments, please cite the Zenodo dataset archive (version v1.0.0 DOI: [`10.5281/zenodo.24850210`](https://doi.org/10.5281/zenodo.24850210); all-versions Concept DOI: [`10.5281/zenodo.24850209`](https://doi.org/10.5281/zenodo.24850209)) as well as the original experimental source references listed in `data/11_source_study_references.csv`:
 
 ```bibtex
 @dataset{Xiao2026_GS_Defect_Dataset,
@@ -105,14 +105,6 @@ If you use this dataset in your research, machine-learning models, or engineerin
   year      = {2026},
   doi       = {10.5281/zenodo.24850210},
   url       = {https://doi.org/10.5281/zenodo.24850210}
-}
-
-@article{Xiao2026_GS_Defects,
-  author  = {Xiao, Shuoting and Fomin, Nikita Igorevich and Xin, Haihui and Kolmakova, Yulia Dmitrievna and Liu, Chong and Zhang, Pengcheng},
-  title   = {Causes, Performance Degradation, and Failure-Mode Transition of Grouted Sleeve Connections with Multiple Defect Types},
-  journal = {Materials},
-  year    = {2026},
-  note    = {Dataset DOI: 10.5281/zenodo.24850210}
 }
 ```
 
